@@ -12,7 +12,10 @@ contém os limites usados no exercício.
 
 1. Abra **Medições por etapas** e clique em **Avaliar modelo**. O resultado é **Aprovado**. O máximo é 4 mm na etapa 5 e o sinal volta a 0 mm na etapa 9.
 2. Na regra do máximo, troque a faixa de 3,75 a 4,25 mm por `0` a `3.5` mm e avalie outra vez. O máximo de 4 mm agora ultrapassa o limite. O resultado passa a **Reprovado**.
-3. Use **Sessão → Desfazer edição do modelo/filtro** até recuperar os dois limites anteriores. Clique em **Avaliar modelo** para atualizar o resultado.
+3. Clique em **Ver falha no gráfico**. O ponto 5 está 0,5 mm acima do limite de 3,5 mm. Clique em **Fechar inspeção**.
+4. Dê um duplo clique no ponto 2 e outro no ponto 5. Abra **Medir A/B…**. Os quatro valores são 1, 2, 3 e 4 mm. A média é 2,5 mm e a diferença ΔY é 3 mm.
+5. Dê o nome `Subida` ao trecho e clique em **Salvar trecho A/B**. Selecione o trecho e clique em **Ver no gráfico** para voltar a ele.
+6. Use **Sessão → Desfazer edição do modelo/filtro** até recuperar os dois limites anteriores. Clique em **Avaliar modelo** para atualizar o resultado.
 
 ## Sinal temporal e filtragem
 

@@ -1,5 +1,13 @@
 # Histórico do Sinalis
 
+## 0.18.0
+
+- **Ver falha no gráfico** leva ao ponto que violou um limite. Os controles de inspeção percorrem as ocorrências na ordem das amostras.
+- **Medir A/B…** mostra diferenças, extremos, média e RMS. Os trechos com nome ficam na sessão e suas medidas entram nos relatórios.
+- A importação de CSV e TSV permite escolher canais e guardar a configuração de cada instrumento. O lote permite ordenar capturas por margem e abrir a captura com o modelo correspondente.
+- Os modelos aceitam critérios de período, frequência, ciclo de trabalho e tempos de subida e descida. É possível duplicar um critério e ajustar a cópia.
+- A medição de período e ciclo de trabalho voltou a reconhecer ciclos completos quando os dois limiares escolhidos ficam do mesmo lado de 50%. A busca de picos usa menos memória em sinais constantes e rampas.
+
 ## 0.17.0
 
 - Os eixos X e Y aceitam unidades personalizadas. Ao apontar para uma amostra, o gráfico mostra o número do ponto e as duas coordenadas.

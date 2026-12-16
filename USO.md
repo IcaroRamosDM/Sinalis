@@ -1,11 +1,11 @@
-# Guia de uso do Sinalis 0.17.0
+# Guia de uso do Sinalis 0.18.0
 
 O Sinalis analisa arquivos locais. Uma tela de pelo menos 1024 × 660 permite
 usar a interface; 1280 × 900 oferece mais espaço para gráficos e critérios.
 
 ## Começar por uma captura
 
-1. Clique em **Abrir sinal…** e escolha um JSON, CSV ou TXT numérico.
+1. Clique em **Abrir sinal…** e escolha um JSON, CSV, TSV ou TXT numérico.
 2. Se o arquivo contiver vários conjuntos possíveis, confira a prévia e escolha
    o sinal correto. Uma recuperação de arquivo defeituoso exige confirmação.
 3. Em **Caracterização**, confira os pontos, as unidades e os metadados.
@@ -18,6 +18,24 @@ modelos de demonstração são fictícios. Para ler uma amostra, aponte para a c
 Clique em **Eixos…** ou no rótulo de um eixo para escolher uma unidade ou digitar a sua. A alteração identifica as amostras na escala em que foram registradas. Por exemplo, se X contém 250 e esse número representa milissegundos, escolha **ms**. O valor continuará sendo 250. O modelo de validação mantém suas próprias unidades exigidas.
 
 No cabeçalho, **Tema escuro** alterna as cores. A preferência é mantida na próxima abertura. Os menus **Sessão**, **Analisar** e **Exportar** ficam acima das quatro abas.
+
+## Selecionar os canais do instrumento
+
+Ao abrir uma tabela CSV ou TSV, confira **Primeira linha contém os nomes das
+colunas**. Selecione **Coordenada X**, **Grandeza Y**, o tipo de captura e as
+unidades. Para medir por etapas, você pode usar a posição da amostra como X.
+Para medir tempos, escolha a coluna de tempo em ordem crescente.
+
+Por exemplo, numa tabela com as colunas `Tempo (ms)`, `CH1 (V)` e `CH2 (mA)`,
+selecione o tempo como X e CH2 como Y para analisar a corrente. Escolha
+**Tempo**, informe `ms` e `mA` e confira a prévia. Se o arquivo mudar e os
+dados da prévia divergirem, abra-o de novo para conferir a seleção.
+
+Para repetir essa escolha, marque **Guardar esta configuração para o
+instrumento**, dê um nome e clique em **Importar captura**. A configuração fica
+neste computador. O programa identifica as colunas pelos nomes, mesmo quando
+a ordem muda. Use cabeçalhos distintos e preenchidos para ativar a seleção
+automática.
 
 ## Modelo e sessão
 
@@ -52,6 +70,33 @@ passar; basta um conjunto completo aprovado.
 Mostrar a curva de Lagrange não ativa sua validação. Nós utilizados na
 construção da curva não constituem uma comparação independente. Envelope e
 critérios de Lagrange habilitados acrescentam suas próprias exigências.
+
+### Localizar uma falha
+
+Quando uma falha corresponde a uma amostra, clique em **Ver falha no gráfico**.
+Use **Anterior** e **Próxima** para percorrer as ocorrências em ordem de ponto.
+Confira o valor, o limite e o desvio. Clique em **Fechar inspeção** para voltar
+a marcar o gráfico. Uma média fora da faixa, por exemplo, diz respeito ao
+conjunto da captura e não identifica um ponto isolado.
+
+### Validar uma forma de onda
+
+Para testar o período, informe os limites em segundos. Para 100 Hz com período
+aceitável de 9,5 a 10,5 ms, os limites de período são `0.0095` e `0.0105`.
+Frequência usa Hz e ciclo de trabalho usa porcentagem. Subida e descida usam
+segundos e os níveis de 10% e 90% da amplitude da captura. Essas regras exigem
+amostragem regular e unidade de tempo reconhecida. Se faltarem transições
+para a medida, o critério fica inconclusivo.
+
+Para repetir uma condição em dois pontos, use **Editar → Ações → Duplicar
+critério**. Dê nomes diferentes às regras e ajuste os índices de cada uma.
+
+## Medir um trecho do gráfico
+
+1. Em **Validação** ou **Caracterização**, dê um duplo clique no ponto A e outro no ponto B.
+2. Abra **Medir A/B…**. ΔX e ΔY são as diferenças de B em relação a A. Mínimo, máximo, média e RMS incluem os dois pontos.
+3. Dê um nome ao trecho e clique em **Salvar trecho A/B**. Para encontrá-lo depois, selecione-o na lista e use **Ver no gráfico**.
+4. Salve a sessão para conservar os trechos com a captura. As medições também aparecem nos relatórios JSON, HTML e PDF.
 
 ## Comparar e medir
 
@@ -92,6 +137,16 @@ filtros e experimentar uma parte da cadeia. Cada execução começa pela entrada
 capturas selecionadas. O processamento não percorre subpastas nem segue links
 de arquivos. Confira o resumo CSV: ele distingue avaliações, arquivos
 existentes, erros e cancelamento.
+
+Para CSV ou TSV de um instrumento, selecione a configuração em **Colunas dos
+arquivos CSV** antes de iniciar o lote. Ao terminar, clique em **Comparar
+resultados…**. Clique no título de um critério para ordenar pela margem até
+o limite mais próximo. Uma margem negativa indica quanto a medida excedeu a
+faixa. Se a margem for zero, confira se o limite aceita igualdade. Selecione
+uma linha e clique em **Abrir captura e modelo** para examinar o sinal.
+
+No lote, `ensaio.csv` gera `EVAL_ensaio.csv.json`. O nome inclui a extensão da
+captura para distinguir arquivos como `ensaio.csv` e `ensaio.json`.
 
 No fluxo de arquivos, `ensaio.json` corresponde a `TEST_ensaio.json` e produz
 `EVAL_ensaio.json`. Os originais são preservados; um relatório existente exige
