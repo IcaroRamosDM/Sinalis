@@ -1,5 +1,12 @@
 # Histórico do Sinalis
 
+## 0.19.0
+
+Em **Osciloscópio**, escolha **Simulador** na lista de conexões para explorar
+uma captura sem ligar um equipamento. A versão inclui suporte experimental ao
+Rigol DHO802 por USB e rede. A verificação usou simulação. A operação em
+equipamento físico e a execução nativa no Windows ainda precisam de validação.
+
 ## 0.18.0
 
 - **Ver falha no gráfico** leva ao ponto que violou um limite. Os controles de inspeção percorrem as ocorrências na ordem das amostras.

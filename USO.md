@@ -1,4 +1,15 @@
-# Guia de uso do Sinalis 0.18.0
+# Guia de uso do Sinalis 0.19.0
+
+## Experimentar o osciloscópio sem equipamento
+
+1. No painel **Osciloscópio**, mude **Conexão** para **Simulador**.
+2. Selecione o canal 1 e use **Identificar**. Confira a indicação de simulação.
+3. Use **Capturar** para examinar o sinal de exemplo. Os valores são fictícios.
+
+A integração física com o DHO802 é experimental. A leitura da memória exige
+que a aquisição já esteja parada (STOP) no aparelho. Para verificar os cálculos,
+use o simulador ou importe uma captura conhecida. O suporte ao equipamento
+real e a execução no Windows ainda aguardam validação nativa.
 
 O Sinalis analisa arquivos locais. Uma tela de pelo menos 1024 × 660 permite
 usar a interface; 1280 × 900 oferece mais espaço para gráficos e critérios.

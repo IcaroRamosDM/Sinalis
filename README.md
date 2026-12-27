@@ -9,25 +9,32 @@ numa sessão para retomar o trabalho depois. A análise é feita no seu computad
 
 ## Download
 
-| Sistema | Sinalis 0.18.0 |
+| Sistema | Sinalis 0.19.0 |
 |---|---|
-| Ubuntu 24.04/26.04 e Debian 12/13 (amd64) | [Baixar instalador Linux](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.18.0/sinalis_0.18.0_amd64.deb) |
-| Windows x64 | [Baixar ZIP para Windows](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.18.0/Sinalis-0.18.0-Windows-x64.zip) |
+| Ubuntu 24.04/26.04 e Debian 12/13 (amd64) | [Baixar instalador Linux](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.0/sinalis_0.19.0_amd64.deb) |
+| Windows x64 | [Baixar ZIP para Windows](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.0/Sinalis-0.19.0-Windows-x64.zip) |
 
 No Linux, abra um terminal na pasta do download e instale o pacote. Depois,
 procure **Sinalis** no menu de aplicativos.
 
 ```sh
-sudo apt install ./sinalis_0.18.0_amd64.deb
+sudo apt install ./sinalis_0.19.0_amd64.deb
 ```
 
 No Windows, extraia o ZIP inteiro e abra `Sinalis.exe` na pasta `Sinalis`.
 Mantenha a pasta `examples` junto ao executável. O pacote Windows ainda aguarda
 teste nativo e o executável está sem assinatura digital.
 
-[Outras versões](https://github.com/IcaroRamosDM/Sinalis/releases) · [Hashes SHA-256 dos downloads](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.18.0/SHA256SUMS.txt)
+[Outras versões](https://github.com/IcaroRamosDM/Sinalis/releases) · [Hashes SHA-256 dos downloads](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.0/SHA256SUMS.txt)
 
-## Novidades da 0.18.0
+## Novidades da 0.19.0
+
+Em **Osciloscópio**, escolha **Simulador** na lista de conexões para explorar
+uma captura sem ligar um equipamento. A versão inclui suporte experimental ao
+Rigol DHO802 por USB e rede. A verificação usou simulação. A operação em
+equipamento físico e a execução nativa no Windows ainda precisam de validação.
+
+## Importar e medir
 
 Em **Validação**, use **Ver falha no gráfico** para ir à amostra que violou
 um limite. Para medir só uma parte da curva, dê um duplo clique em cada
