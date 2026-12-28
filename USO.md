@@ -1,4 +1,6 @@
-# Guia de uso do Sinalis 0.19.1
+# Guia de uso do Sinalis 0.20.0
+
+No cabeçalho, escolha o idioma ao lado de **Sobre**. Salve seu trabalho antes de fechar. A escolha é aplicada ao reabrir o programa. O [guia de primeira utilização](HOW_TO_USE.md) está disponível em português, inglês e espanhol.
 
 ## Experimentar o osciloscópio sem equipamento
 

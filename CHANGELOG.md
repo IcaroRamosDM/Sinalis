@@ -1,5 +1,13 @@
 # Histórico do Sinalis
 
+## 0.20.0
+
+O menu de idioma ao lado de **Sobre** permite usar o Sinalis em português brasileiro, inglês ou espanhol. Salve a sessão e reabra o aplicativo para aplicar a escolha. O seletor do osciloscópio continua disponível para o painel de aquisição.
+
+Choose **English** in the top bar, save your work and reopen Sinalis. All five tabs, dialogs, help and reports use the selected language.
+
+Selecciona **Español** en la barra superior, guarda tu trabajo y vuelve a abrir Sinalis. Las cinco pestañas, los diálogos, la ayuda y los informes usan el idioma elegido.
+
 ## 0.19.1
 
 - A aba Aquisição reúne captura simulada e leitura do osciloscópio com o atalho Ctrl+5.

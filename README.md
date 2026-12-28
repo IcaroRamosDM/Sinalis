@@ -9,33 +9,35 @@ numa sessão para retomar o trabalho depois. A análise é feita no seu computad
 
 [Primeira captura](HOW_TO_USE.md) · [English](#english) · [Español](#español)
 
+**Idioma da interface.** No cabeçalho, ao lado de **Sobre**, escolha **Português**, **English** ou **Español**. Salve o trabalho e reabra o Sinalis para aplicar a escolha às cinco abas. O seletor do osciloscópio permite mudar somente o painel de aquisição durante uma leitura simulada.
+
 **Experimente sem equipamento.** Pressione **Ctrl+5**, selecione **Simulador** em **Conexão** e clique em **Capturar**. O canal CH1 gera uma senoide e o CH2 mostra pulsos. A imagem exibe o CH2 em modo de memória.
 
 ![Captura simulada de pulsos no canal CH2, com 20.000 pontos e valores de 0 a 0,1 A](sinalis.png)
 
 ## Download
 
-| Sistema | Sinalis 0.19.1 |
+| Sistema | Sinalis 0.20.0 |
 |---|---|
-| Ubuntu 24.04/26.04 e Debian 12/13 (amd64) | [Baixar instalador Linux](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/sinalis_0.19.1_amd64.deb) |
-| Windows x64 | [Baixar ZIP para Windows](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/Sinalis-0.19.1-Windows-x64.zip) |
+| Ubuntu 24.04/26.04 e Debian 12/13 (amd64) | [Baixar instalador Linux](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/sinalis_0.20.0_amd64.deb) |
+| Windows x64 | [Baixar ZIP para Windows](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/Sinalis-0.20.0-Windows-x64.zip) |
 
 No Linux, abra um terminal na pasta do download e instale o pacote. Depois,
 procure **Sinalis** no menu de aplicativos.
 
 ```sh
-sudo apt install ./sinalis_0.19.1_amd64.deb
+sudo apt install ./sinalis_0.20.0_amd64.deb
 ```
 
 No Windows, extraia o ZIP inteiro e abra `Sinalis.exe` na pasta `Sinalis`.
 Mantenha a pasta `examples` junto ao executável. O pacote Windows ainda aguarda
 teste nativo e o executável está sem assinatura digital.
 
-[Outras versões](https://github.com/IcaroRamosDM/Sinalis/releases) · [Hashes SHA-256 dos downloads](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/SHA256SUMS.txt)
+[Outras versões](https://github.com/IcaroRamosDM/Sinalis/releases) · [Hashes SHA-256 dos downloads](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/SHA256SUMS.txt)
 
-## O que mudou na versão 0.19.1
+## O que mudou na versão 0.20.0
 
-Os temas claro e escuro agora cobrem as cinco abas. Ao sair com alterações, você pode salvar a sessão, voltar à edição ou descartar o rascunho. No Linux, o programa libera as fontes e os ícones ao fechar a última janela.
+A seleção de idioma inclui as abas, os menus, a ajuda, as mensagens e os relatórios. O idioma é uma preferência do aplicativo. Nomes de sinais, notas, unidades e valores guardados pelo usuário são preservados.
 
 Em **Aquisição → Osciloscópio**, escolha **Simulador** na lista de conexões para explorar
 uma captura sem ligar um equipamento. A versão inclui suporte experimental ao
@@ -69,23 +71,27 @@ com uma senoide de 100 Hz. Para analisar seus dados, clique em **Abrir sinal…*
 
 ## English
 
+**Choose your language.** Next to **Sobre** at the top, select **English**. Save your work, close Sinalis and reopen it. All five tabs will use English. The oscilloscope panel also has a separate language control for the current session.
+
 Sinalis opens waveform files, measures peaks, checks signals against limits and compares filtered results with the original data. Files stay on your computer.
 
-- **Linux amd64** — Download the [.deb](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/sinalis_0.19.1_amd64.deb). From the download directory, run `sudo apt install ./sinalis_0.19.1_amd64.deb` and open Sinalis from the application menu.
-- **Windows x64** — Extract the entire [ZIP](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/Sinalis-0.19.1-Windows-x64.zip) and open `Sinalis.exe`. This cross-compiled package is unsigned and has not been tested on a Windows desktop.
-- **First capture** — Press **Ctrl+5**, choose **Simulador** and capture the synthetic signal. The [step-by-step guide](HOW_TO_USE.md#english) explains how to inspect the samples and compare filtered data.
+- **Linux amd64** — Download the [.deb](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/sinalis_0.20.0_amd64.deb). From the download directory, run `sudo apt install ./sinalis_0.20.0_amd64.deb` and open Sinalis from the application menu.
+- **Windows x64** — Extract the entire [ZIP](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/Sinalis-0.20.0-Windows-x64.zip) and open `Sinalis.exe`. This cross-compiled package is unsigned and has not been tested on a Windows desktop.
+- **First capture** — Press **Ctrl+5**, choose **Simulator** and capture the synthetic signal. The [step-by-step guide](HOW_TO_USE.md#english) explains how to inspect the samples and compare filtered data.
 
-The oscilloscope panel supports three languages. The main analysis controls use Portuguese labels. Physical DHO802 operation is experimental. See the [license](LICENSE.md) for terms and contact details.
+Use **Validation** for test limits, **Characterization** for peaks and timing, **Laboratory** for synthetic data, **Filter** for processing and **Acquisition** for captures. Physical DHO802 operation is experimental. See the [license](LICENSE.md) for terms and contact details.
 
 ## Español
 
+**Elige el idioma.** En la parte superior, junto a **Sobre**, selecciona **Español**. Guarda tu trabajo, cierra Sinalis y vuelve a abrirlo. Las cinco pestañas usarán español. El osciloscopio tiene un selector adicional para cambiar solo el idioma del panel durante la sesión.
+
 Sinalis permite abrir capturas, medir picos, comprobar límites y comparar una señal filtrada con los datos originales. El análisis se realiza en tu equipo.
 
-- **Linux amd64** — Descarga el paquete [.deb](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/sinalis_0.19.1_amd64.deb). Desde la carpeta de descargas, ejecuta `sudo apt install ./sinalis_0.19.1_amd64.deb` y abre Sinalis desde el menú de aplicaciones.
-- **Windows x64** — Extrae todo el archivo [ZIP](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.19.1/Sinalis-0.19.1-Windows-x64.zip) y abre `Sinalis.exe`. El paquete se compiló desde Linux, no está firmado y aún no se ha probado en un escritorio Windows.
+- **Linux amd64** — Descarga el paquete [.deb](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/sinalis_0.20.0_amd64.deb). Desde la carpeta de descargas, ejecuta `sudo apt install ./sinalis_0.20.0_amd64.deb` y abre Sinalis desde el menú de aplicaciones.
+- **Windows x64** — Extrae todo el archivo [ZIP](https://github.com/IcaroRamosDM/Sinalis/releases/download/v0.20.0/Sinalis-0.20.0-Windows-x64.zip) y abre `Sinalis.exe`. El paquete se compiló desde Linux, no está firmado y aún no se ha probado en un escritorio Windows.
 - **Primera captura** — Pulsa **Ctrl+5**, elige **Simulador** y captura la señal de prueba. La [guía paso a paso](HOW_TO_USE.md#español) explica cómo consultar las muestras y comparar el filtrado.
 
-El panel del osciloscopio ofrece tres idiomas. Los controles principales de análisis usan etiquetas en portugués. La comunicación con el DHO802 físico es experimental. Consulta la [licencia](LICENSE.md) antes de usar el programa.
+La comunicación con el DHO802 físico es experimental. Consulta la [licencia](LICENSE.md) antes de usar el programa.
 
 ## Licença
 
