@@ -1,6 +1,6 @@
 # Formatos de arquivo
 
-O Sinalis 0.19.0 abre sinais em JSON e tabelas em CSV, TSV ou TXT. Se um
+O Sinalis 0.19.1 abre sinais em JSON e tabelas em CSV, TSV ou TXT. Se um
 JSON contiver mais de uma série, a prévia permite escolher qual importar.
 Confira as unidades de X e Y antes de comparar capturas. Alterar o nome de uma
 unidade mantém os valores numéricos.

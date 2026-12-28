@@ -1,5 +1,12 @@
 # Histórico do Sinalis
 
+## 0.19.1
+
+- A aba Aquisição reúne captura simulada e leitura do osciloscópio com o atalho Ctrl+5.
+- As cinco abas e os diálogos de confirmação usam os temas claro e escuro.
+- A comparação no Filtro distingue a entrada violeta da saída azul.
+- No Linux, o encerramento libera as fontes e os ícones antes de fechar a conexão gráfica.
+
 ## 0.19.0
 
 Em **Osciloscópio**, escolha **Simulador** na lista de conexões para explorar

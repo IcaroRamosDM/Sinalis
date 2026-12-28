@@ -1,8 +1,8 @@
-# Guia de uso do Sinalis 0.19.0
+# Guia de uso do Sinalis 0.19.1
 
 ## Experimentar o osciloscópio sem equipamento
 
-1. No painel **Osciloscópio**, mude **Conexão** para **Simulador**.
+1. Na aba **Aquisição** (Ctrl+5), no painel **Osciloscópio**, mude **Conexão** para **Simulador**.
 2. Selecione o canal 1 e use **Identificar**. Confira a indicação de simulação.
 3. Use **Capturar** para examinar o sinal de exemplo. Os valores são fictícios.
 
@@ -28,7 +28,7 @@ modelos de demonstração são fictícios. Para ler uma amostra, aponte para a c
 
 Clique em **Eixos…** ou no rótulo de um eixo para escolher uma unidade ou digitar a sua. A alteração identifica as amostras na escala em que foram registradas. Por exemplo, se X contém 250 e esse número representa milissegundos, escolha **ms**. O valor continuará sendo 250. O modelo de validação mantém suas próprias unidades exigidas.
 
-No cabeçalho, **Tema escuro** alterna as cores. A preferência é mantida na próxima abertura. Os menus **Sessão**, **Analisar** e **Exportar** ficam acima das quatro abas.
+No cabeçalho, **Tema escuro** alterna as cores. A preferência é mantida na próxima abertura. Os menus **Sessão**, **Analisar** e **Exportar** ficam acima das cinco abas.
 
 ## Selecionar os canais do instrumento
 
@@ -135,7 +135,8 @@ Os pontos começam em P1 e os extremos dos trechos são inclusivos. Se dois trec
 Use **Enviar para Validação** para analisar a prévia ou, na aba **Filtro**, escolha a entrada do Laboratório.
 
 Em **Filtro**, confira a amostragem, escolha o processamento e compare a entrada
-com a saída. Sugestões são heurísticas; características úteis também podem ser
+com a saída. A entrada preservada aparece em violeta e a saída em azul.
+As sugestões são estimativas. Características úteis também podem ser
 suavizadas. Um processamento demorado permite navegar por outras abas; aguarde
 sua conclusão antes de substituir a sessão.
 
@@ -176,7 +177,7 @@ próprio documento. Há também exportação CSV para espectro, picos e diferen�
 
 | Tecla | Ação |
 |---|---|
-| Ctrl+1 a Ctrl+4 | Validação, Caracterização, Laboratório e Filtro |
+| Ctrl+1 a Ctrl+5 | Validação, Caracterização, Laboratório, Filtro e Aquisição |
 | Ctrl+O | Abrir sinal |
 | Ctrl+Shift+O | Abrir sessão |
 | Ctrl+Shift+S | Salvar sessão |
